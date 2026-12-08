@@ -1,6 +1,6 @@
 # It was easy, but that is not the most important part:
 **Notice what happened:** <br/>
-The classical technique for *maximizing/minimizing a function of the type f(x)=x*(N-x)* was used, but with the little change that the f(x) was actually f(x)=tri(x). <br/>
+The classical technique for *maximizing/minimizing a function of the type f(x)=x(N-x)* was used, but with the little change that the f(x) was actually f(x)=tri(x). <br/>
 So by *working out small simulations* I could reduce the problem to the previous mentioned technique. <br/>
 
 BUT there is also something that is very important: <br/>
