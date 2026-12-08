@@ -1,4 +1,5 @@
 # Key tools:
+- *using the rules of the game from the problem statement*
 - *running small simulations*
 - *represent list in the 2D plane*
 - *partition of the sample space into cases* (the cases were 2: all elements are different. some element repeats.).
